@@ -1,8 +1,7 @@
 <img width="916" height="332" alt="grafik" src="https://github.com/user-attachments/assets/714f89c2-aded-4d51-823c-25a27d550491" />
 
-## Code
-
-Here you can find mainly JavaScript and Python projects, but also some Android-related projects and n8n-based applications. In 2024 I participated at the Progressive Democracy Lab from the Friedrich Ebert Stiftung with my project about a [blockchain based voting system](https://github.com/erhard3mem/blockchainvote2). One of my prior work was the digitalization of the Biblioteca Alemana Nicaragüense by using KOHA. A long time ago, during school time, I was working on some Database-schema-synchronization tool.
+Hello. I'm currently working as sr. ERP consultant at Up to date GmbH.
+Here you can find a picture of me: https://www.fes.de/en/shaping-the-future 
 
 ### Gaming
 
