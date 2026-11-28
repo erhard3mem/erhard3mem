@@ -2,7 +2,7 @@
 
 ## Code
 
-Here you can find mainly JavaScript and Python projects, but also some Android-related projects and n8n-based applications. In 2024 I participated at the Progressive Democracy Lab from the Friedrich Ebert Stiftung in Germany with my project about a [blockchain based voting system](https://github.com/erhard3mem/blockchainvote2). One of my prior work was the digitalization of the Biblioteca Alemana Nicaragüense by using KOHA. A long time ago, during school time, I was working on some Database-schema-synchronization tool.
+Here you can find mainly JavaScript and Python projects, but also some Android-related projects and n8n-based applications. In 2024 I participated at the Progressive Democracy Lab from the Friedrich Ebert Stiftung with my project about a [blockchain based voting system](https://github.com/erhard3mem/blockchainvote2). One of my prior work was the digitalization of the Biblioteca Alemana Nicaragüense by using KOHA. A long time ago, during school time, I was working on some Database-schema-synchronization tool.
 
 ### Gaming
 
