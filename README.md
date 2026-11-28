@@ -1,6 +1,9 @@
 <img width="916" height="332" alt="grafik" src="https://github.com/user-attachments/assets/714f89c2-aded-4d51-823c-25a27d550491" />
 
+
+
 Hello. I'm currently working as sr. ERP consultant at Up to date GmbH.
+
 Here you can find a picture of me: https://www.fes.de/en/shaping-the-future 
 
 ### Gaming
