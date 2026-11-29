@@ -7,7 +7,7 @@ Here you can find a picture of me: https://www.fes.de/en/shaping-the-future
 
 ### Gaming
 
-I came across this game a while ago when having a gaming night with friends. It's called Lumen and it makes real fun. I took on the "challenge" to code it. Have a look into the repos and you'll find it. First, I wrote the game as web application running on a server, but then I thought it may be more convenient to run it locally, and I ported the game to rust. You can download the AppImage for Linux from the repo or click [here](https://github.com/erhard3mem/lumenX-rust/blob/main/build-appimage/LumenX-x86_64.AppImage).
+I came across this game a while ago during a gaming night with friends. It's called Lumen, and it's really fun. I took on the "challenge" of coding it — have a look at the repo and you'll find it. I first wrote the game as a web application running on a server, but then I thought it would be more convenient to run it locally, so I ported it to Rust. You can download the Linux AppImage from the repo or click [here](https://github.com/erhard3mem/lumenX-rust/blob/main/build-appimage/LumenX-x86_64.AppImage).
 
 ### Travel
 
